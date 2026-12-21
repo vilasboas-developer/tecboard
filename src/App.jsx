@@ -3,6 +3,8 @@ import { Banner } from './components/Banner'
 import { FormularioEvento } from './components/FormularioEvento'
 import { Tema } from './components/Tema'
 import { CardEvento } from './components/CardEvento'
+import { Footer } from './components/Footer'
+
 import { useState } from 'react'
 
 // no react, componentes são FUNÇÕES
@@ -51,7 +53,7 @@ function App() {
   return (
     <main>
       <header>
-        <img src="/logo.png" alt="#" />
+        <img src="/logo.png" alt="Tecboard" />
       </header>
       <Banner />
       <FormularioEvento temas={temas} aoSubmeter={adicionarEvento} />
@@ -73,25 +75,7 @@ function App() {
           )
         })}
       </section>
-
-      {/* <section>
-        <Tema tema={temas[0]} />
-      </section>
-      <section>
-        <Tema tema={temas[1]} />
-      </section>
-      <section>
-        <Tema tema={temas[2]} />
-      </section>
-      <section>
-        <Tema tema={temas[3]} />
-      </section>
-      <section>
-        <Tema tema={temas[4]} />
-      </section>
-      <section>
-        <Tema tema={temas[5]} />
-      </section> */}
+      <Footer />
     </main>
   )
 }

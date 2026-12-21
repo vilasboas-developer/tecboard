@@ -1,0 +1,14 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding-block: 16px;
+}
+
+.footer-rights {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 120%;
+}
