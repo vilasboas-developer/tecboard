@@ -1,0 +1,46 @@
+.card-evento {
+  background-color: #212121;
+  display: flex;
+  flex-direction: column;
+  width: min(282px, 90%);
+}
+
+.card-evento img {
+  width: 100%;
+  aspect-ratio: 282 / 237;
+  object-fit: cover;
+}
+
+.card-evento .corpo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+  padding: 24px 16px;
+}
+
+.card-evento .tag {
+  background-color: #4a4949;
+  border-radius: 4px;
+  align-self: flex-start;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 120%;
+  letter-spacing: 10%;
+  text-transform: uppercase;
+  padding: 8px;
+}
+
+.card-evento .data {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 120%;
+}
+
+.card-evento .titulo {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 125%;
+}

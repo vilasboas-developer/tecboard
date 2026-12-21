@@ -1,0 +1,16 @@
+.form-evento {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  background-color: #212121;
+  border-radius: 16px;
+  padding: 32px 28px;
+  margin: 64px auto 60px;
+  width: min(384px, 90%);
+}
+
+.campos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

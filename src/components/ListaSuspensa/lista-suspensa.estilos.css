@@ -1,0 +1,21 @@
+.lista-suspensa-form {
+  background-color: transparent;
+  border: 1px solid #4a4949;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.lista-suspensa-form:has(option[value=""]:checked) {
+  color: #4a4949;
+}
+
+.lista-suspensa-form option {
+  color: #ffffff;
+  background-color: #212121;
+}
+
+.lista-suspensa-form option[value=""] {
+  color: #4a4949;
+}
