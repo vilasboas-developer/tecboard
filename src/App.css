@@ -9,6 +9,7 @@ header {
   display: flex;
   flex-direction: column;
   gap: 64px;
+  padding-bottom: 60px;
 }
 
 .container-tema {
